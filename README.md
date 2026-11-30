@@ -12,7 +12,7 @@ A Cisco Packet Tracer enterprise networking project demonstrating a dual-stack I
 
 The simulated enterprise network consists of one headquarters and two remote branches. HQ provides WAN connectivity to both branches.
 
-![Enterprise network topology](assets/topology.png)
+![Enterprise network topology](/evidence/screenshots/topology.png)
 
 ### Devices
 
