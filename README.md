@@ -12,7 +12,7 @@ A Cisco Packet Tracer enterprise networking project demonstrating a dual-stack I
 
 The simulated enterprise network consists of one headquarters and two remote branches. HQ provides WAN connectivity to both branches.
 
-![Enterprise network topology](/evidence/screenshots/topology.png)
+![Enterprise network topology](enterprise-ipv6-migration/evidence/screenshots/topology.png)
 
 ### Devices
 
@@ -86,31 +86,31 @@ HQ uses three departmental VLANs (10, 20, and 30). Each branch uses a separate L
 
 **HQ VLAN verification**
 
-![HQ VLAN verification](assets/hq-vlan-validation.png)
+![HQ VLAN verification](enterprise-ipv6-migration/evidence/screenshots/hq-vlan-validation.png)
 
 **HQ trunk verification**
 
-![HQ trunk verification](assets/hq-trunk-validation.png)
+![HQ trunk verification](enterprise-ipv6-migration/evidence/screenshots/hq-trunk-validation.png)
 
 ### Dynamic routing
 
 OSPFv2 and OSPFv3 were configured in Area 0. The captured HQ router output shows both branch routers in the `FULL` neighbor state.
 
-![OSPF neighbor verification](assets/ospf-neighbor-validation.png)
+![OSPF neighbor verification](enterprise-ipv6-migration/evidence/screenshots/ospf-neighbor-validation.png)
 
 ### End-to-end IPv4 and IPv6 connectivity
 
 The screenshots below show successful IPv4 and IPv6 ping tests from the HQ administration PC, including connectivity to the local subnet and a remote IPv6 destination.
 
-![IPv4 and IPv6 connectivity tests](assets/ipv4-ipv6-connectivity.png)
+![IPv4 and IPv6 connectivity tests](enterprise-ipv6-migration/evidence/screenshots/ipv4-ipv6-connectivity.png)
 
 The HQ administration PC's configured IPv4 and IPv6 addresses and default gateways are shown here:
 
-![HQ PC addressing](assets/hq-pc-ipv6-configuration.png)
+![HQ PC addressing](enterprise-ipv6-migration/evidence/screenshots/hq-pc-ipv6-configuration.png)
 
 An additional capture shows the PC addressing details in the Packet Tracer command prompt:
 
-![HQ PC addressing details](assets/hq-pc-ipv6-configuration-detail.png)
+![HQ PC addressing details](enterprise-ipv6-migration/evidence/screenshots/hq-pc-ipv6-configuration-detail.png)
 
 ---
 
@@ -136,11 +136,11 @@ Port Security was configured on PC-facing access ports with a maximum of one MAC
 
 The HQ-SW1 output below shows one learned MAC address on each of its six protected access ports and zero recorded violations in that capture.
 
-![HQ switch port security](assets/hq-port-security.png)
+![HQ switch port security](enterprise-ipv6-migration/evidence/screenshots/hq-port-security.png)
 
 BR1-SW1 VLAN membership, interface status, and port-security summary were also captured. The shown port-security output reports zero current learned addresses at the time of that capture, so it is configuration/status evidence rather than proof of sticky MAC learning on those ports.
 
-![BR1 switch VLAN, status, and port-security output](assets/br1-switch-vlan-status-port-security.png)
+![BR1 switch VLAN, status, and port-security output](enterprise-ipv6-migration/evidence/screenshots/br1-switch-vlan-status-port-security.png)
 
 ### PortFast, BPDU Guard, and unused ports
 
@@ -243,12 +243,6 @@ The `assets/` folder in this README package contains the screenshots embedded ab
 - Architecture, migration, risk, and testing documentation.
 
 ---
-
-## 9. Author
-
-**Adnan Sami Anik**  
-Computer Science and Engineering  
-American International University-Bangladesh (AIUB)
 
 - GitHub: [4dn4n4n1k](https://github.com/4dn4n4n1k)
 
